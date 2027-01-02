@@ -27,4 +27,4 @@ doctor1.display_details()
 print("\n--- APPOINTMENT DETAILS ---")
 appointment1.display_details()
 appointment2.display_details()
-appointment3.display_details(
+appointment3.display_details()

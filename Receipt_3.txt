@@ -1,0 +1,10 @@
+          CAREDESK CLINIC
+           PAYMENT RECEIPT
+--------------------------------
+Bill ID: 3
+Patient ID: 4
+Appointment ID: 4
+Amount: Rs. 200.0
+Payment Status: Pending
+--------------------------------
+       Thank you for visiting!
